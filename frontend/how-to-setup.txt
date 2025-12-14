@@ -1,0 +1,14 @@
+MUI
+
+@mui/material @emotion/react @emotion/styled
+@mui/x-date-pickers @mui/x-date-pickers-pro
+
+dat-fns@3.2 
+
+React Hook Form
+react-hook-Form zod @hookform/resolvers 
+
+api
+@tanstack/react-query axios loadsh
+npm install -D @hookform/devtools
+
